@@ -159,7 +159,8 @@ This project was developed to strengthen my front-end development skills through
 Aspiring Full Stack Developer
 
 - **GitHub:** [bikashchetry2009-beep](https://github.com/bikashchetry2009-beep)
-- **Live Website:** [ROAM – Travel Website](https://bikashchetry2009-beep.github.io/Roam-travel-website-1.0-/)
+- **LinkedIn:** Connect with me(www.linkedin.com/in/bikash-chetry-628b75335)
+
 
 ---
 
