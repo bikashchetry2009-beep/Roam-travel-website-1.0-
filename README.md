@@ -159,7 +159,7 @@ This project was developed to strengthen my front-end development skills through
 Aspiring Full Stack Developer
 
 - **GitHub:** [bikashchetry2009-beep](https://github.com/bikashchetry2009-beep)
-- **LinkedIn:** Connect with me(www.linkedin.com/in/bikash-chetry-628b75335)
+- **LinkedIn:** www.linkedin.com/in/bikash-chetry-628b75335
 
 
 ---
